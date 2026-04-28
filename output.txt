@@ -1,0 +1,277 @@
+C:\Users\Shrir\.jdks\openjdk-25.0.1\bin\java.exe "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.2.5\lib\idea_rt.jar=52717" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath D:\java\food_delivery_system\out\production\food_delivery_system Main
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 1
+
+--- Available Restaurants ---
+R1 | A2B | Veg | Distance: 2.0 km
+R2 | KFC | FastFood | Distance: 5.0 km
+R3 | Dominos | Pizza | Distance: 10.0 km
+R4 | SS Biryani | Biryani | Distance: 7.0 km
+R5 | Mess | South | Distance: 16.0 km
+
+Enter Restaurant ID: R1
+
+Menu of A2B
+M1 | Idli | Rs.40.0 | Qty: 10
+M2 | Dosa | Rs.60.0 | Qty: 10
+
+Enter Item ID to add (0 to stop): M1
+Enter quantity: 2
+Added Idli
+
+Enter Item ID to add (0 to stop): M2
+Enter quantity: 1
+Added Dosa
+
+Enter Item ID to add (0 to stop): 0
+
+Delivery Charge: Rs.20.0
+Restaurant accepted order
+Order placed successfully
+Arun accepted delivery
+Partner assigned: Arun
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 2
+
+--- Order Details ---
+
+Order ID: O1
+Status: PLACED
+Idli - Rs.40.0
+Dosa - Rs.60.0
+Total: Rs.160.0
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 3
+Cancelling order...
+Order cancelled. Retry again.
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 1
+
+--- Available Restaurants ---
+R1 | A2B | Veg | Distance: 2.0 km
+R2 | KFC | FastFood | Distance: 5.0 km
+R3 | Dominos | Pizza | Distance: 10.0 km
+R4 | SS Biryani | Biryani | Distance: 7.0 km
+R5 | Mess | South | Distance: 16.0 km
+
+Enter Restaurant ID: R1
+
+Menu of A2B
+M1 | Idli | Rs.40.0 | Qty: 9
+M2 | Dosa | Rs.60.0 | Qty: 10
+
+Enter Item ID to add (0 to stop): M1
+Enter quantity: 5
+Added Idli
+
+Enter Item ID to add (0 to stop): M2
+Enter quantity: 2
+Added Dosa
+
+Enter Item ID to add (0 to stop): 0
+
+Delivery Charge: Rs.0.0
+Restaurant accepted order
+Order placed successfully
+Vijay accepted delivery
+Partner assigned: Vijay
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 2
+
+--- Order Details ---
+
+Order ID: O1
+Status: PLACED
+Idli - Rs.40.0
+Dosa - Rs.60.0
+Total: Rs.320.0
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 1
+
+--- Available Restaurants ---
+R1 | A2B | Veg | Distance: 2.0 km
+R2 | KFC | FastFood | Distance: 5.0 km
+R3 | Dominos | Pizza | Distance: 10.0 km
+R4 | SS Biryani | Biryani | Distance: 7.0 km
+R5 | Mess | South | Distance: 16.0 km
+
+Enter Restaurant ID: R2
+
+Menu of KFC
+M3 | Burger | Rs.120.0 | Qty: 10
+
+Enter Item ID to add (0 to stop): M3
+Enter quantity: 2
+Added Burger
+
+Enter Item ID to add (0 to stop): 0
+
+Delivery Charge: Rs.60.0
+Restaurant accepted order
+Order placed successfully
+No partner available
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 1
+
+--- Available Restaurants ---
+R1 | A2B | Veg | Distance: 2.0 km
+R2 | KFC | FastFood | Distance: 5.0 km
+R3 | Dominos | Pizza | Distance: 10.0 km
+R4 | SS Biryani | Biryani | Distance: 7.0 km
+R5 | Mess | South | Distance: 16.0 km
+
+Enter Restaurant ID: R3
+
+Menu of Dominos
+M4 | Pizza | Rs.300.0 | Qty: 10
+
+Enter Item ID to add (0 to stop): M4
+Enter quantity: 5
+Added Pizza
+
+Enter Item ID to add (0 to stop): 0
+
+Delivery Charge: Rs.120.0
+Restaurant accepted order
+Order placed successfully
+No partner available
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 3
+Cancelling order...
+Order cancelled. Retry again.
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 1
+
+--- Available Restaurants ---
+R1 | A2B | Veg | Distance: 2.0 km
+R2 | KFC | FastFood | Distance: 5.0 km
+R3 | Dominos | Pizza | Distance: 10.0 km
+R4 | SS Biryani | Biryani | Distance: 7.0 km
+R5 | Mess | South | Distance: 16.0 km
+
+Enter Restaurant ID: R2
+
+Menu of KFC
+M3 | Burger | Rs.120.0 | Qty: 8
+
+Enter Item ID to add (0 to stop): M5
+Invalid Item ID!
+
+Enter Item ID to add (0 to stop): 0
+
+Delivery Charge: Rs.60.0
+Restaurant accepted order
+Order placed successfully
+No partner available
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 2
+
+--- Order Details ---
+
+Order ID: O1
+Status: PLACED
+Total: Rs.60.0
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 3
+Cancelling order...
+Order cancelled. Retry again.
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 2
+
+--- Order Details ---
+No active order found!
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 1
+
+--- Available Restaurants ---
+R1 | A2B | Veg | Distance: 2.0 km
+R2 | KFC | FastFood | Distance: 5.0 km
+R3 | Dominos | Pizza | Distance: 10.0 km
+R4 | SS Biryani | Biryani | Distance: 7.0 km
+R5 | Mess | South | Distance: 16.0 km
+
+Enter Restaurant ID: R5
+❌ Not serviceable (Distance > 15km)
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 3
+No order to cancel!
+
+========== FOOD DELIVERY SYSTEM ==========
+1. Place Order
+2. View Order
+3. Cancel Order
+4. Exit
+Enter your choice: 4
+Thank you for using the system!
+
+Process finished with exit code 0
